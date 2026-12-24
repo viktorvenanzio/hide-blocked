@@ -1,0 +1,6 @@
+{
+  "name": "Hide Blocked",
+  "description": "Hides chosen users from the blocked list and count",
+  "authors": [{ "name": "me" }],
+  "main": "index.js"
+}
